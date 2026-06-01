@@ -75,9 +75,9 @@ export default function Home() {
       <GitHubActivity/>
       <Experience />
       <QuoteComponent random={true}/>
-      <TextHoverEffect text='Kaustubh'/>
       <ContactForm/>
       <Footer/>
+      <TextHoverEffect text='Kaustubh'/>
       </SmoothScroll>
     </main>
   );

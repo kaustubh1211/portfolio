@@ -32,13 +32,12 @@ export const TextHoverEffect = ({
   }, [cursor]);
 
   return (
-    <Container>
       <svg
         ref={svgRef}
         width="100%"
         height="100%"
-        viewBox="0 0 300 100"
-        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 -34 300 80" 
+       xmlns="http://www.w3.org/2000/svg"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
         onMouseMove={(e) => setCursor({ x: e.clientX, y: e.clientY })}
@@ -133,6 +132,6 @@ export const TextHoverEffect = ({
           {text}
         </text>
       </svg>
-    </Container>
+  
   );
 };
