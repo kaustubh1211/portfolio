@@ -26,17 +26,39 @@ interface ExperienceItem {
 
 const experiences: ExperienceItem[] = [
   {
+  id: 0, // put this first since it's your current job, adjust ids as needed
+  company: "eClerx",
+  logo: "/company/eclerx.jpeg",
+  location: "Mumbai", // adjust if different
+  status: "Working",
+  dateRange: "May 2025 - Present",
+  roles: [
+    {
+      position: "Analyst",
+      type: "Full-time",
+      duration: "05/2025 - Present",
+      description: [
+        "Managed and updated web pages using a CMS platform, ensuring content accuracy, consistency & timely publishing.",
+        "Created and structured new pages following content guidelines and SEO best practices.",
+        "Performed QA checks across pages to maintain formatting, layout & cross-browser consistency.",
+        "Collaborated with cross-functional teams to execute content updates and page revisions efficiently.",
+      ]
+    }
+  ],
+  technologies: ["CMS", "Content Management", "SEO", "Web Publishing"],
+},
+  {
     id: 1,
     company: "Techluminix",
     logo: "/company/techluminix.svg",
     location: "Mumbai",
-    status: "Working",
-    dateRange: "Jan 2025 - Present",
+    status: "Completed",
+    dateRange: "Jan 2025 - feb-2026",
     roles: [
       {
         position: "Full Stack Developer",
         type: "Full-time",
-        duration: "04/2025 - Present",
+        duration: "04/2025 - 02/2026",
         description: [
           "Developed & maintained full-stack e-commerce and admin systems using Next.js, Node.js, PostgreSQL & Prisma.",
           "Built REST APIs for authentication, product management, MLM structure & recharge system.",
@@ -80,7 +102,7 @@ const experiences: ExperienceItem[] = [
 ];
 
 const Experience: React.FC = () => {
-  const [expandedId, setExpandedId] = useState<number | null>(1);
+  const [expandedId, setExpandedId] = useState<number | null>(0);
 
   const toggleExpand = (id: number) => {
     setExpandedId(expandedId === id ? null : id);
