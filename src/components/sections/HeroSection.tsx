@@ -305,7 +305,7 @@ const Hero: React.FC = () => {
             className="flex flex-wrap gap-4"
           >
             <Link
-              href="/resume.pdf"
+              href="/Kaustubh_Patil_Frontend_Resume.pdf"
               className="px-6 py-3 bg-gray-900 dark:bg-white text-white dark:text-black rounded-lg font-medium hover:bg-gray-800 dark:hover:bg-gray-200 transition-all hover:scale-105"
               target="_blank"
             >
