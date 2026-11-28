@@ -25,11 +25,11 @@ interface ExperienceItem {
 }
 
 const experiences: ExperienceItem[] = [
-  {
-  id: 0, // put this first since it's your current job, adjust ids as needed
+{
+  id: 0, // current job, keep first
   company: "eClerx",
   logo: "/company/eclerx.jpeg",
-  location: "Mumbai", // adjust if different
+  location: "Mumbai, India",
   status: "Working",
   dateRange: "May 2025 - Present",
   roles: [
@@ -38,14 +38,22 @@ const experiences: ExperienceItem[] = [
       type: "Full-time",
       duration: "05/2025 - Present",
       description: [
-        "Managed and updated web pages using a CMS platform, ensuring content accuracy, consistency & timely publishing.",
-        "Created and structured new pages following content guidelines and SEO best practices.",
-        "Performed QA checks across pages to maintain formatting, layout & cross-browser consistency.",
-        "Collaborated with cross-functional teams to execute content updates and page revisions efficiently.",
-      ]
-    }
+        "Developed reusable, responsive front-end UI components and page templates for enterprise client websites, cutting new-page build time by 30% across 20+ sites.",
+        "Optimized Core Web Vitals and asset delivery on global client pages, improving load speed by 25% while meeting technical SEO and accessibility standards.",
+        "Led cross-browser compatibility testing across Chromium, WebKit, and Gecko, resolving 50+ UI layout regressions before production release.",
+        "Built Python automation scripts for content ingestion, asset validation, and batch updates, reducing manual turnaround time by 40%.",
+      ],
+    },
   ],
-  technologies: ["CMS", "Content Management", "SEO", "Web Publishing"],
+  technologies: [
+    "UI Components",
+    "Responsive Design",
+    "Core Web Vitals",
+    "Technical SEO",
+    "Cross-Browser Testing",
+    "Accessibility",
+    "Python",
+  ],
 },
   {
     id: 1,
